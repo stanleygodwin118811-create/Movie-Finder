@@ -1,0 +1,76 @@
+body {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+h1 {
+    margin-bottom: 24px;
+}
+
+form {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    font: inherit;
+}
+
+button {
+    padding: 10px 16px;
+    cursor: pointer;
+    font: inherit;
+}
+
+#results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.show {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.show img {
+    width: 100px;
+    height: auto;
+    border-radius: 4px;
+}
+
+.show h2 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+}
+
+.show p {
+    line-height: 1.45;
+}
+
+#message {
+    min-height: 1.5em;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
